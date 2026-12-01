@@ -1,0 +1,73 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 253, 247);
+    color: rgb(34, 34, 34);
+}
+
+/* Header */
+header {
+    background-color: rgb(85, 37, 131);
+    color: rgb(253, 185, 39);
+    text-align: center;
+    padding: 30px;
+}
+
+header p {
+    color: rgb(255, 255, 255);
+}
+
+/* Welcome Section */
+.welcome {
+    background-color: rgb(255, 255, 255);
+}
+
+/* Headings */
+.welcome h2,
+.section-title {
+    color: rgb(85, 37, 131);
+}
+
+
+/* Picture Navigation Grid */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Picture Cards */
+.card {
+    display: block;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    text-decoration: none;
+    color: rgb(34, 34, 34);
+    border-radius: 10px;
+    overflow: hidden;
+    border-bottom: 5px solid rgb(253, 185, 39);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: rgb(85, 37, 131);
+}
+
+.card p {
+    padding: 0 15px 15px;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(85, 37, 131);
+    color: rgb(255, 255, 255);
+    border-top: 5px solid rgb(253, 185, 39);
+}
+
