@@ -1,0 +1,131 @@
+* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 253, 247);
+    color: rgb(34, 34, 34);
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: rgb(85, 37, 131);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    border-right: 5px solid rgb(253, 185, 39);
+}
+
+.sidebar h2 {
+    color: rgb(253, 185, 39);
+    border-bottom: 2px solid rgb(253, 185, 39);
+}
+
+/* Navigation */
+.sidebar nav a {
+    color: rgb(255, 255, 255);
+}
+
+.sidebar nav a:hover {
+    color: rgb(253, 185, 39);
+}
+
+/* Main Content */
+.content {
+    background-color: rgb(255, 253, 247);
+}
+
+.content h1 {
+    color: rgb(85, 37, 131);
+    border-bottom: 4px solid rgb(253, 185, 39);
+}
+
+/* Pictures */
+.picture-row img {
+    border: 3px solid rgb(253, 185, 39);
+}
+
+/* Information */
+.information {
+    background-color: rgb(255, 255, 255);
+    border: 3px solid rgb(253, 185, 39);
+}
+
+.information h2 {
+    color: rgb(85, 37, 131);
+}
+
+/* Footer */
+.page-layout footer {
+    background-color: rgb(85, 37, 131);
+    color: rgb(255, 255, 255);
+    border-top: 5px solid rgb(253, 185, 39);
+}
+
+/* Lakers Big Moments Image Gallery */
+
+.moments-gallery {
+    padding: 25px;
+    background-color: rgb(255, 255, 240);
+}
+
+.moments-gallery h2 {
+    color: rgb(85, 37, 131);
+    text-align: center;
+    border-bottom: 3px solid rgb(253, 185, 39);
+    padding-bottom: 12px;
+}
+
+.moments-gallery > p {
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.gallery-card {
+    background-color: rgb(255, 255, 255);
+    border: 3px solid rgb(253, 185, 39);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-card h3 {
+    color: rgb(85, 37, 131);
+    padding: 0 10px;
+}
+
+.gallery-card p {
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+.gallery-card a {
+    display: inline-block;
+    background-color: rgb(85, 37, 131);
+    color: rgb(255, 255, 255);
+    padding: 10px 18px;
+    border: 2px solid rgb(253, 185, 39);
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.gallery-card a:hover {
+    background-color: rgb(65, 25, 105);
+}
+
+@media (max-width: 650px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}

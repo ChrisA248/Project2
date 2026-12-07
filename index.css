@@ -71,3 +71,64 @@ footer {
     border-top: 5px solid rgb(253, 185, 39);
 }
 
+/* Lakers Fan Feedback Form */
+
+.fan-form {
+    background-color: rgb(255, 255, 240);
+    border: 3px solid rgb(253, 185, 39);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px 0;
+}
+
+.fan-form h2 {
+    color: rgb(85, 37, 131);
+    text-align: center;
+}
+
+.fan-form p {
+    text-align: center;
+}
+
+.fan-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.fan-form label {
+    color: rgb(85, 37, 131);
+    font-weight: bold;
+}
+
+.fan-form input,
+.fan-form select,
+.fan-form textarea {
+    padding: 12px;
+    border: 2px solid rgb(253, 185, 39);
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.fan-form textarea {
+    min-height: 100px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.form-buttons button {
+    background-color: rgb(85, 37, 131);
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(253, 185, 39);
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-buttons button:hover {
+    background-color: rgb(65, 25, 105);
+}
