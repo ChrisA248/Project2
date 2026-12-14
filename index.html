@@ -1,121 +1,100 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Los Angeles Lakers</title>
+    <title>Los Angeles Lakers | Home</title>
     <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>LOS ANGELES LAKERS</h1>
-        <p>THE PURPLE AND GOLD LEGACY</p>
-    </header>
+<header class="home-header">
+    <h1>LOS ANGELES LAKERS</h1>
+    <p>Welcome to the home of the purple and gold</p>
+</header>
 
-    <main>
+<nav class="home-nav">
+    <a href="index.html">Home</a>
+    <a href="Lakers-history.html">History</a>
+    <a href="lakers-legends.html">Legends</a>
+    <a href="lakers-acc.html">Accomplishments</a>
+    <a href="Lakers-BigMoments.html">Big Moments</a>
+</nav>
 
-        <section class="welcome">
+<main class="home-content">
 
-            <img src="laker-banner.jpg" alt="Lakers banner">
-
-            <h2>WELCOME TO LAKERS HISTORY</h2>
-
+    <section class="welcome">
+        <div class="welcome-text">
+            <h2>Welcome to Lakers Nation</h2>
             <p>
-                Explore the history, legendary players, championships,
-                and unforgettable moments of the Los Angeles Lakers.
-                Discover what makes the Lakers one of the most
-                recognized teams in basketball.
+                The Los Angeles Lakers are one of the most famous and
+                successful basketball franchises in NBA history.
+                Known for their purple and gold colors, the Lakers have
+                created a legacy filled with championships, legendary
+                players, and unforgettable moments.
             </p>
-
-        </section>
-
-        <h2 class="section-title">EXPLORE THE WEBSITE</h2>
-
-        <section class="categories">
-
-            <a href="Lakers-history.html" class="card">
-                <img src="lakers-history.jpg" alt="Lakers history">
-                <h3>THE LAKERS</h3>
-                <p>Learn about the team's history and identity.</p>
-            </a>
-
-            <a href="lakers-legends.html" class="card">
-                <img src="laker-legend.jpg" alt="Lakers legends">
-                <h3>LAKERS LEGENDS</h3>
-                <p>Discover the greatest players in Lakers history.</p>
-            </a>
-
-            <a href="lakers-acc.html" class="card">
-                <img src="lakers-team.jpg" alt="Lakers team">
-                <h3>ACCOMPLISHMENTS & ACCOLADES</h3>
-                <p>Explore championships, awards, and achievements.</p>
-            </a>
-
-            <a href="Lakers-BigMoments.html" class="card">
-                <img src="laker-moment.jpg" alt="Lakers big moments">
-                <h3>BIG MOMENTS</h3>
-                <p>Relive unforgettable games and historic moments.</p>
-            </a>
-
-        </section>
-
-        <section class="fan-form">
-
-    <h2>LAKERS FAN FEEDBACK</h2>
-
-    <p>Tell us about your favorite Lakers players and moments!</p>
-
-    <form action="#" method="post">
-
-        <label for="name">Full Name:</label>
-        <input type="text" id="name" name="name"
-               placeholder="Enter your name" required>
-
-        <label for="email">Email Address:</label>
-        <input type="email" id="email" name="email"
-               placeholder="Enter your email" required>
-
-        <label for="player">Favorite Lakers Player:</label>
-        <input type="text" id="player" name="player"
-               placeholder="Example: Kobe Bryant" required>
-
-        <label for="era">Favorite Lakers Era:</label>
-        <select id="era" name="era" required>
-            <option value="">Choose an era</option>
-            <option>Showtime Era</option>
-            <option>Kobe and Shaq Era</option>
-            <option>Kobe Bryant Era</option>
-            <option>LeBron James Era</option>
-            <option>Luka Doncic Era</option>
-        </select>
-
-        <label for="moment">Favorite Lakers Moment:</label>
-        <input type="text" id="moment" name="moment"
-               placeholder="Tell us your favorite moment" required>
-
-        <label for="comments">Additional Comments:</label>
-        <textarea id="comments" name="comments"
-                  placeholder="Share your thoughts"></textarea>
-
-        <div class="form-buttons">
-            <button type="submit">Submit</button>
-            <button type="reset">Reset</button>
+            <p>
+                Explore this website to learn about the team's history,
+                greatest players, accomplishments, and biggest moments.
+            </p>
         </div>
 
-    </form>
+        <img src="laker-banner.jpg" alt="Los Angeles Lakers banner">
+    </section>
 
-</section>
+    <h2 class="home-section-title">Explore the Lakers</h2>
 
+    <section class="home-cards">
 
-    </main>
+        <article class="home-card">
+            <a href="Lakers-history.html">
+                <img src="lakers-history.jpg" alt="Lakers history">
+                <h3>Lakers History</h3>
+            </a>
+            <p>Discover how the Lakers became one of basketball's greatest franchises.</p>
+        </article>
 
-    <footer>
-        <h3>LOS ANGELES LAKERS</h3>
-        <p>Celebrating the history and legacy of the purple and gold.</p>
-        <p>Contact Information</p>
-    </footer>
+        <article class="home-card">
+            <a href="lakers-legends.html">
+                <img src="laker-legend.jpg" alt="Lakers legendary players">
+                <h3>Lakers Legends</h3>
+            </a>
+            <p>Meet the players who helped build the Lakers legacy.</p>
+        </article>
+
+        <article class="home-card">
+            <a href="lakers-acc.html">
+                <img src="lakers-team.jpg" alt="Los Angeles Lakers team">
+                <h3>Accomplishments</h3>
+            </a>
+            <p>Explore the championships, awards, and records earned by the team.</p>
+        </article>
+
+        <article class="home-card">
+            <a href="Lakers-BigMoments.html">
+                <img src="laker-moment.jpg" alt="Lakers memorable moments">
+                <h3>Big Moments</h3>
+            </a>
+            <p>Revisit some of the most memorable moments in Lakers history.</p>
+        </article>
+
+    </section>
+
+    <section class="home-quote">
+        <h2>More Than a Basketball Team</h2>
+        <p>
+            The Lakers represent generations of greatness, teamwork,
+            dedication, and championship basketball.
+        </p>
+    </section>
+
+</main>
+
+<footer class="home-footer">
+    <p>Los Angeles Lakers | Purple and Gold Forever</p>
+</footer>
 
 </body>
 </html>
