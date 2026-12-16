@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lakers Accomplishments</title>
     <link rel="stylesheet" href="pages.css">
+
+    <style>
+        .accomplishments-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .accomplishment-column {
+            background-color: white;
+            padding: 22px;
+            border-top: 5px solid rgb(253, 185, 39);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .accomplishment-column h2 {
+            color: rgb(85, 37, 131);
+            margin-top: 0;
+        }
+
+        .accomplishment-column p {
+            line-height: 1.7;
+        }
+
+        .accomplishment-column ul {
+            padding-left: 20px;
+            line-height: 1.9;
+        }
+
+        .accomplishment-column img {
+            width: 100%;
+            max-height: 180px;
+            object-fit: contain;
+            margin-top: 15px;
+        }
+
+        @media screen and (max-width: 900px) {
+            .accomplishments-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .accomplishments-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <header>
@@ -31,82 +82,107 @@
                 championships, individual awards, retired jerseys, and
                 legendary performances.
             </p>
-            <img src="lakers-team.jpg" alt="Los Angeles Lakers team">
         </section>
 
-        <section class="content-section">
-            <h2>NBA Championships</h2>
-            <p>
-                The Lakers have won 17 NBA championships, tying them with
-                the Boston Celtics for the most championships in NBA history.
-                Their championship years include:
-            </p>
-            <ul>
-                <li>1949</li>
-                <li>1950</li>
-                <li>1952</li>
-                <li>1953</li>
-                <li>1954</li>
-                <li>1972</li>
-                <li>1980</li>
-                <li>1982</li>
-                <li>1985</li>
-                <li>1987</li>
-                <li>1988</li>
-                <li>2000</li>
-                <li>2001</li>
-                <li>2002</li>
-                <li>2009</li>
-                <li>2010</li>
-                <li>2020</li>
-            </ul>
-        </section>
+        <div class="accomplishments-grid">
 
-        <section class="content-section">
-            <h2>Individual Awards</h2>
-            <p>
-                Lakers players have earned many individual honors throughout
-                the years. These awards recognize outstanding performances
-                during the regular season and playoffs.
-            </p>
-            <ul>
-                <li>Multiple NBA Most Valuable Player awards</li>
-                <li>Multiple NBA Finals Most Valuable Player awards</li>
-                <li>Numerous NBA All-Star selections</li>
-                <li>Multiple scoring titles</li>
-                <li>Defensive Player of the Year honors</li>
-            </ul>
-        </section>
+            <section class="accomplishment-column">
+                <h2>NBA Championships</h2>
+                <p>
+                    The Lakers have won 17 NBA championships, tying them
+                    with the Boston Celtics for the most championships
+                    in NBA history.
+                </p>
+                <ul>
+                    <li>1949</li>
+                    <li>1950</li>
+                    <li>1952</li>
+                    <li>1953</li>
+                    <li>1954</li>
+                    <li>1972</li>
+                    <li>1980</li>
+                    <li>1982</li>
+                    <li>1985</li>
+                    <li>1987</li>
+                    <li>1988</li>
+                    <li>2000</li>
+                    <li>2001</li>
+                    <li>2002</li>
+                    <li>2009</li>
+                    <li>2010</li>
+                    <li>2020</li>
+                </ul>
+            </section>
 
-        <section class="content-section">
-            <h2>Retired Jersey Numbers</h2>
-            <p>
-                The Lakers honor some of their greatest players by retiring
-                their jersey numbers. These numbers represent players who
-                made a lasting impact on the organization.
-            </p>
-            <ul>
-                <li>8 and 24 — Kobe Bryant</li>
-                <li>32 — Magic Johnson</li>
-                <li>33 — Kareem Abdul-Jabbar</li>
-                <li>34 — Shaquille O'Neal</li>
-                <li>42 — James Worthy</li>
-                <li>44 — Jerry West</li>
-                <li>13 — Wilt Chamberlain</li>
-                <li>22 — Elgin Baylor</li>
-            </ul>
-        </section>
+            <section class="accomplishment-column">
+                <h2>Individual Awards</h2>
+                <p>
+                    Lakers players have earned many individual honors
+                    throughout the years. These awards recognize
+                    outstanding performances during the regular
+                    season and playoffs.
+                </p>
+                <ul>
+                    <li>NBA Most Valuable Player awards</li>
+                    <li>NBA Finals MVP awards</li>
+                    <li>NBA All-Star selections</li>
+                    <li>Scoring titles</li>
+                    <li>Defensive Player of the Year honors</li>
+                </ul>
+            </section>
 
-        <section class="content-section">
-            <h2>More Than Championships</h2>
-            <p>
-                The Lakers' accomplishments are about more than trophies.
-                The franchise has influenced basketball culture, developed
-                legendary players, and created a worldwide fan base.
-                Their success has helped make the purple and gold one of
-                the most recognizable identities in sports.
-            </p>
-        </section>
+            <section class="accomplishment-column">
+                <h2>Retired Jersey Numbers</h2>
+                <p>
+                    The Lakers honor some of their greatest players by
+                    retiring their jersey numbers. These numbers represent
+                    players who made a lasting impact on the organization.
+                </p>
+                <ul>
+                    <li>8 and 24 — Kobe Bryant</li>
+                    <li>32 — Magic Johnson</li>
+                    <li>33 — Kareem Abdul-Jabbar</li>
+                    <li>34 — Shaquille O'Neal</li>
+                    <li>42 — James Worthy</li>
+                    <li>44 — Jerry West</li>
+                    <li>13 — Wilt Chamberlain</li>
+                    <li>22 — Elgin Baylor</li>
+                </ul>
+            </section>
+
+            <section class="accomplishment-column">
+                <h2>Team Records</h2>
+                <p>
+                    The Lakers have created impressive team achievements
+                    throughout their history. Their winning tradition
+                    includes championship seasons, playoff success,
+                    and memorable performances.
+                </p>
+                <ul>
+                    <li>17 NBA championships</li>
+                    <li>Multiple championship eras</li>
+                    <li>Many NBA Finals appearances</li>
+                    <li>Historic winning teams</li>
+                    <li>One of the NBA's most recognized franchises</li>
+                </ul>
+            </section>
+
+            <section class="accomplishment-column">
+                <h2>More Than Championships</h2>
+                <p>
+                    The Lakers' accomplishments are about more than
+                    trophies. The franchise has influenced basketball
+                    culture, developed legendary players, and created
+                    a worldwide fan base.
+                </p>
+                <p>
+                    Their success has helped make the purple and gold
+                    one of the most recognizable identities in sports.
+                </p>
+                <img src="lakers-team.jpg" alt="Los Angeles Lakers team">
+            </section>
+
+        </div>
 
     </main>
 

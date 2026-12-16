@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lakers History</title>
     <link rel="stylesheet" href="pages.css">
+
+    <style>
+        .history-section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+            overflow: auto;
+        }
+
+        .history-section h2 {
+            color: rgb(85, 37, 131);
+        }
+
+        .history-section p {
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .history-image {
+            width: 35%;
+            max-width: 300px;
+            height: auto;
+            max-height: 250px;
+            object-fit: contain;
+            margin: 10px 20px 10px 0;
+            float: left;
+        }
+
+        .history-image.right {
+            float: right;
+            margin: 10px 0 10px 20px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .history-image,
+            .history-image.right {
+                float: none;
+                display: block;
+                width: 100%;
+                max-width: 100%;
+                max-height: 250px;
+                margin: 10px auto;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <header>
@@ -32,59 +80,84 @@
                 have become known for their championships, superstar players,
                 and exciting style of basketball.
             </p>
-            <img src="lakers-history.jpg" alt="Los Angeles Lakers history">
         </section>
 
-        <section class="content-section">
+        <section class="history-section">
             <h2>The Minneapolis Years</h2>
+
+            <img class="history-image" src="lakers-history.jpg"
+                alt="Lakers history">
+
             <p>
                 The Lakers were originally based in Minneapolis, Minnesota.
                 During this era, the team became a major force in professional
                 basketball. Led by George Mikan, the Lakers won multiple
                 championships and established an early winning tradition.
+                Their success helped make the franchise one of the first
+                major powers in professional basketball.
             </p>
         </section>
 
-        <section class="content-section">
+        <section class="history-section">
             <h2>The Move to Los Angeles</h2>
+
+            <img class="history-image right" src="lakers-team.jpg"
+                alt="Los Angeles Lakers team">
+
             <p>
-                In 1960, the franchise moved to Los Angeles. The move helped
-                introduce the Lakers to a larger audience and began a new
-                chapter for the organization. Players such as Jerry West and
-                Elgin Baylor became important figures during this period.
+                In 1960, the franchise moved to Los Angeles. The move introduced
+                the Lakers to a larger audience and began a new chapter for
+                the organization. Players such as Jerry West and Elgin Baylor
+                became important figures during this period. The team continued
+                to build its reputation as one of the NBA's most recognizable
+                franchises.
             </p>
         </section>
 
-        <section class="content-section">
+        <section class="history-section">
             <h2>The Showtime Era</h2>
+
+            <img class="history-image" src="magic-1980.jpg"
+                alt="Magic Johnson during the Showtime era">
+
             <p>
                 During the 1980s, Magic Johnson led the Lakers through an
-                exciting period known as Showtime. The team became famous for
-                its fast-paced offense, passing, and entertaining style of play.
-                The Lakers won five championships during the decade.
+                exciting period known as Showtime. The team became famous
+                for its fast-paced offense, passing, and entertaining style
+                of play. Alongside players such as Kareem Abdul-Jabbar and
+                James Worthy, Magic helped the Lakers win five championships
+                during the decade.
             </p>
-            <img src="magic-1980.jpg" alt="Magic Johnson during the Showtime era">
         </section>
 
-        <section class="content-section">
+        <section class="history-section">
             <h2>The Kobe and Shaq Era</h2>
+
+            <img class="history-image right" src="kobe-81.jpg"
+                alt="Kobe Bryant playing for the Lakers">
+
             <p>
-                In the early 2000s, Kobe Bryant and Shaquille O'Neal led the
-                Lakers to three consecutive NBA championships. Later, Kobe
-                became the leader of the team and helped bring two more
-                championships to Los Angeles.
+                In the early 2000s, Kobe Bryant and Shaquille O'Neal led
+                the Lakers to three consecutive NBA championships.
+                After Shaq's departure, Kobe became the leader of the
+                team and helped bring two more championships to Los Angeles
+                in 2009 and 2010. This era became one of the most memorable
+                periods in Lakers history.
             </p>
-            <img src="kobe-81.jpg" alt="Kobe Bryant playing for the Lakers">
         </section>
 
-        <section class="content-section">
+        <section class="history-section">
             <h2>The Modern Lakers</h2>
+
+            <img class="history-image" src="lakers-team.jpg"
+                alt="Modern Lakers team">
+
             <p>
                 The Lakers continued their championship tradition in the
-                modern era. In 2020, LeBron James and Anthony Davis led the
-                team to an NBA championship. The franchise continues to
-                attract major basketball talent and remains one of the
-                most followed teams in the NBA.
+                modern era. In 2020, LeBron James and Anthony Davis led
+                the team to an NBA championship. The franchise continues
+                to attract major basketball talent and remains one of
+                the most followed teams in the NBA.
             </p>
         </section>
 
